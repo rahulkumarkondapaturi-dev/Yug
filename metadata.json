@@ -1,0 +1,6 @@
+{
+  "name": "Viral AI Studio",
+  "description": "AI-powered long-form YouTube video creation studio with Gemini script & storyboard generation, Hindi/English/Telugu narration, sound design, subtitle studio, Veo video pipeline architecture, and cloud project library.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
